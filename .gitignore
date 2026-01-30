@@ -1,0 +1,10 @@
+# Foundry Artifacts
+out/
+cache/
+
+# Environment
+.env
+
+# Coverage
+lcov.info
+coverage/
